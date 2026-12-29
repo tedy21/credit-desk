@@ -1,0 +1,61 @@
+# Secrets: only .env.example may be tracked
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+secrets/
+credentials*.json
+
+# Local databases and runtime data
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+var/
+tmp/
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Node
+node_modules/
+coverage/
+*.tsbuildinfo
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+*~
+.~lock.*
+.DS_Store
+Thumbs.db
+
+# Private working documents
+docs/IMPLEMENTATION_PLAN.md
+docs/REQUIREMENTS_TRACEABILITY.md
+docs/ARCHITECTURE_PROPOSAL.md
+docs/TEST_STRATEGY.md
+docs/RISK_REGISTER.md
